@@ -39,15 +39,15 @@
     "typescript": "catalog:core",
     "typescript-eslint": "catalog:eslint"
   },
-  "packageManager": "pnpm@12.17.0",
+  "packageManager": "pnpm@12.29.0",
   "engines": {
-    "node": "24.22.3",
-    "pnpm": "12.17.0"
+    "node": "24.24.0",
+    "pnpm": "12.29.0"
   },
   "devEngines": {
     "runtime": {
       "name": "node",
-      "version": "24.22.3",
+      "version": "24.24.0",
       "onFail": "download"
     }
   }
